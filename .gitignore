@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Local environment files hold your SDK key. Never commit them.
+.env
+.env*.local

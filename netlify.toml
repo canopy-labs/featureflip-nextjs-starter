@@ -1,0 +1,4 @@
+# Read by the "Deploy to Netlify" button: it asks the deployer for each key below.
+# Netlify builds Next.js with zero config, so no [build] section is needed.
+[template.environment]
+FEATUREFLIP_SDK_KEY = "Server SDK key from your Featureflip dashboard (SDK Keys page)"

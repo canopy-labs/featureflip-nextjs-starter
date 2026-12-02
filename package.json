@@ -1,0 +1,32 @@
+{
+  "name": "featureflip-nextjs-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js App Router starter with Featureflip feature flags wired in through the Flags SDK and OpenFeature.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@featureflip/node": "^2.20.0",
+    "@featureflip/openfeature-node": "^0.3.2",
+    "@flags-sdk/openfeature": "^0.1.3",
+    "@openfeature/server-sdk": "^1.23.0",
+    "flags": "^4.6.1",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
