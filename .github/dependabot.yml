@@ -7,6 +7,11 @@ updates:
     groups:
       dependencies:
         patterns: ['*']
+    ignore:
+      # Types track the oldest Node the template supports (engines: >=20.19), so code
+      # written against them runs everywhere it claims to. Move this with `engines`.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:
